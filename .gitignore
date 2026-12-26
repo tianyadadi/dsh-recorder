@@ -1,0 +1,39 @@
+# 本地配置与状态（不进仓库）
+config.ini
+position.txt
+mic.txt
+mic_on.txt
+source.txt
+_recorder.log
+*.log
+
+# 构建产物与备份
+*.exe
+*.bak*
+out/
+__pycache__/
+*.pyc
+*.pyo
+
+# 便携依赖与模型（体积大 / 含私人声纹，自行准备）
+ffmpeg/
+pyenv/
+pipcache/
+bin/
+models/u2net/
+models/*.onnx
+models/*.rnnn
+models/*.wav
+models/*.bak*
+
+# 开发辅助 / 旧素材
+Diag.cs
+TestMic.cs
+make-icon.cs
+make-icon.exe
+app-dai.ico
+app-ink.ico
+app-sky.ico
+app-yue.ico
+icon-*.png
+whale_girl.png
